@@ -1,0 +1,79 @@
+{
+  "personal": {
+    "name": "Husain",
+    "title": "Full Stack Developer",
+    "bio": "I build scalable web applications from database to UI. Passionate about clean architecture, developer experience, and shipping products that matter.",
+    "email": "husain@example.com",
+    "location": "Bahrain",
+    "avatar": "/avatar.png",
+    "resume": "/resume.pdf",
+    "social": {
+      "github": "https://github.com/husain",
+      "linkedin": "https://linkedin.com/in/husain",
+      "twitter": "https://twitter.com/husain"
+    }
+  },
+  "skills": [
+    { "category": "Frontend", "items": ["React", "Next.js", "Astro", "TypeScript", "Tailwind CSS"] },
+    { "category": "Backend", "items": ["Node.js", "Express", "NestJS", "Python", "FastAPI"] },
+    { "category": "Database", "items": ["PostgreSQL", "MongoDB", "DynamoDB", "Redis"] },
+    { "category": "DevOps", "items": ["AWS", "Docker", "CI/CD", "Terraform"] }
+  ],
+  "experience": [
+    {
+      "company": "Tech Company",
+      "role": "Senior Full Stack Developer",
+      "period": "2022 – Present",
+      "description": "Led development of a SaaS platform serving 50k+ users. Architected microservices on AWS, reduced API latency by 40%.",
+      "tech": ["React", "Node.js", "AWS", "PostgreSQL"]
+    },
+    {
+      "company": "Startup Inc.",
+      "role": "Full Stack Developer",
+      "period": "2020 – 2022",
+      "description": "Built and shipped 3 products end-to-end. Owned the full stack from React frontend to Node.js APIs and cloud infrastructure.",
+      "tech": ["Next.js", "Express", "MongoDB", "Docker"]
+    },
+    {
+      "company": "Agency",
+      "role": "Frontend Developer",
+      "period": "2018 – 2020",
+      "description": "Delivered 20+ client projects. Focused on performance, accessibility, and responsive design.",
+      "tech": ["React", "TypeScript", "CSS", "GraphQL"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "CloudDash",
+      "description": "Real-time analytics dashboard with live data streaming, custom charts, and multi-tenant support.",
+      "tech": ["React", "Node.js", "WebSockets", "DynamoDB"],
+      "github": "https://github.com/husain/clouddash",
+      "live": "https://clouddash.example.com",
+      "featured": true
+    },
+    {
+      "name": "DevFlow",
+      "description": "Developer productivity tool that integrates GitHub, Jira, and Slack into a unified workflow.",
+      "tech": ["Next.js", "TypeScript", "PostgreSQL", "Redis"],
+      "github": "https://github.com/husain/devflow",
+      "live": "https://devflow.example.com",
+      "featured": true
+    },
+    {
+      "name": "OpenAPI CLI",
+      "description": "CLI tool that generates type-safe API clients from OpenAPI specs in seconds.",
+      "tech": ["Node.js", "TypeScript"],
+      "github": "https://github.com/husain/openapi-cli",
+      "live": null,
+      "featured": false
+    },
+    {
+      "name": "AuthKit",
+      "description": "Drop-in authentication library for Node.js with JWT, OAuth2, and MFA support.",
+      "tech": ["Node.js", "TypeScript", "Redis"],
+      "github": "https://github.com/husain/authkit",
+      "live": null,
+      "featured": false
+    }
+  ]
+}
